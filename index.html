@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio personal de Nicolás Artajona, estudiante de ciberseguridad y desarrollo web.">
+  <meta name="author" content="Nicolás Artajona">
+  <meta name="keywords" content="portafolio, desarrollo web, ciberseguridad, proyectos, HTML, CSS">
+
+  <title>Portafolio - Nicolás Artajona</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div class="logo">N.A.</div>
+    <nav>
+      <ul>
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#about">Sobre mí</a></li>
+        <li><a href="#portfolio">Proyectos</a></li>
+        <li><a href="#contact">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <section id="hero">
+    <h1>Hola, soy Nicolás 👋</h1>
+    <p>Estudiante de ASIR y apasionado por la ciberseguridad y el desarrollo web.</p>
+    <a href="#portfolio" class="btn">Ver mis proyectos</a>
+  </section>
+  <main>
+    <section id="about">
+      <h2>Sobre mí</h2>
+      <p>
+        Me encanta aprender sobre tecnología, ciberseguridad y programación. 
+        Este portafolio es un proyecto inicial donde muestro un poco de mi trabajo.
+      </p>
+    </section>
+
+    <section id="portfolio">
+      <h2>Mis Proyectos</h2>
+      <div class="grid">
+        <article>
+          <img src="https://metode.es/wp-content/uploads/2023/03/116_web-300x200.jpeg" alt="Primera fotografia">
+          <h3>Monos</h3>
+          <p>Fotografia a animales</p>
+        </article>
+        <article>
+          <img src="https://wallpapers.com/images/thumbnail/blue-desktop-ztswnr9r3lopq01h.webp" alt="Primer cuadro">
+          <h3>Cuadros</h3>
+          <p>Cuadro</p>
+        </article>
+        <article>
+          <img src="https://www.qarnal.es/wp-content/uploads/2023/09/comida-espanola-300x200.jpg" alt="Catering">
+          <h3>Catering</h3>
+          <p>Mi primer catering</p>
+        </article>
+        <article>
+          <img src="https://www.hercules.com/wp-content/uploads/2023/04/IMG_0281-Product_PR-1-300x200.jpg" alt="Sonido">
+          <h3>Mezcla de sonido</h3>
+          <p>Mi primer set</p>
+        </article>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contacto</h2>
+      <form>
+        <label for="name">Nombre:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Correo:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="message">Mensaje:</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>&copy; 2025 Nicolás Artajona - Todos los derechos reservados</p>
+    <div class="socials">
+      <a href="#">Twitter</a> | 
+      <a href="#">LinkedIn</a> | 
+      <a href="#">GitHub</a>
+    </div>
+  </footer>
+</body>
+</html>
